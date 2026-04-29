@@ -81,7 +81,3 @@ claude --add-dir /path/to/project-a --add-dir /path/to/project-b \
 - `docs/`: operating guide and automation notes
 - `examples/`: sample config files
 
-## Publishing Note
-
-Before publishing publicly, choose the license and replace the clone URL in this
-README with the final repository URL.
