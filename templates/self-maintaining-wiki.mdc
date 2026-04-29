@@ -1,0 +1,17 @@
+# Self-Maintaining Wiki
+
+Before answering architecture, planning, pattern, decision, or project-history questions, inspect `wiki/index.md` and relevant project wiki pages.
+
+Use this search order:
+
+1. Project wiki: `wiki/`
+2. Raw notes: `raw/notes/`
+3. Source code and git history
+
+When durable context is discovered, update the wiki before finishing:
+
+- Project-specific facts go in `wiki/`.
+- Unknowns and stale docs go in `wiki/gaps.md`.
+- Record meaningful wiki edits in `wiki/log.md`.
+
+Prefer QMD semantic search when available. Fall back to direct file reads and `rg` when QMD is unavailable.
